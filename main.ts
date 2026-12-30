@@ -1,6 +1,6 @@
 // Swap every adjacent pair of characters on each line of the input.
-// A character is a Unicode code point, so spreading a line into an
-// array keeps characters past U+FFFF whole.
+// A character is a Unicode code point: spreading a line into an array
+// keeps characters past U+FFFF, most emoji among them, whole.
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const inputName = readdirSync("/input").find((name) => name.endsWith(".in"));
